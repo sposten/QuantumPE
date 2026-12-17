@@ -2437,7 +2437,7 @@ Grouped by job. The section number tells you where the full story lives.
 6. (a) About 0.18 nm, right at atomic spacings, which is why thermal neutrons are used for diffraction. (b) About 60 kV; the kinetic energy is about 12% of 511 keV, so relativistic corrections matter at the few-percent level.
 7. (a) $\Delta y = \lambda L/d = 7.8$ mm. (b) The interference term $2\cos(kd\sin\theta)$ averages to zero over many fringes.
 8. (a) $-1 = e^{i\pi}$, $-i = e^{-i\pi/2}$. (b) $\cos^2 + \sin^2 = 1$. (c) $2 + 2\cos\phi$: 0 at $\phi = \pi$, 4 at $\phi = 0$.
-9. (a) $(3, 4i)/5$. (b) Components $(3 + 4)/(5\sqrt2)$ and $(3 - 4)/(5\sqrt2)$ in magnitude; squares are 0.98 and 0.02, summing to 1.
+9. (a) $(3, 4i)/5$. (b) Components $(3 + 4)/(5\sqrt2) = 7/(5\sqrt2)$ and $(3 - 4)/(5\sqrt2) = -1/(5\sqrt2)$; squared moduli are 0.98 and 0.02, summing to 1.
 10. (a) $\pm1$ with eigenvectors $(1, \pm i)/\sqrt2$; yes, Hermitian. (b) $H^\dagger H = I$.
 11. (a) $\lvert c \rvert = 1/\sqrt2$. (b) $\frac{1}{4}(1) + \frac{1}{4}(2) + \frac{1}{2}(3) = 2.25$ eV. (c) $1 - 2 \times 53/512 = 203/256 \approx 0.793$.
 12. (a) Both sides are linear in $\psi$. (b) The cross term gives $\phi_1\phi_2\cos((E_2 - E_1)t/\hbar)$; period $2\pi\hbar/(E_2 - E_1) = h/(E_2 - E_1)$.
