@@ -1723,7 +1723,7 @@ Total probability is conserved to six decimal places, about 54% of the packet tu
 > [!TIP]
 > **Three numerical health checks** for any time evolution: total probability stays 1; for a free packet, $\langle x \rangle$ moves at $k_0$ (Section 12's group velocity); and halving `dt` doesn't change your answer to the digits you care about.
 
-> **Try It Yourself (10 mins):** (a) Set `V0 = 0` and check that the packet's center moves at speed `k0` and its width grows. (Free-packet width: $\sigma(t) = \sigma\sqrt{1 + (t/2\sigma^2)^2}$.) (b) Halve `dt` and confirm the transmitted fraction is unchanged to 4 digits. (c) Replace the `fft` sandwich with nothing (potential only). What happens, and why?
+> **Try It Yourself (10 mins):** (a) Set `V0 = 0` and check that the packet's center moves at speed `k0` and its width grows. (Free-packet width: $\sigma(t) = \sigma\sqrt{1 + (t/2\sigma^2)^2}$.) (b) Halve `dt` to `0.025`, then to `0.0125`, and see how the transmitted fraction settles to 4 digits. (c) Replace the `fft` sandwich with nothing (potential only). What happens, and why?
 
 ### 32. Watching a Wavepacket Tunnel
 
@@ -2459,7 +2459,7 @@ Grouped by job. The section number tells you where the full story lives.
 28. $(\pi^2/2) \times 76.2$ meV $\approx 0.376$ eV, matching Section 13.
 29. (a) The error falls roughly 100-fold for 10-fold more points, consistent with $dx^2$. (c) Yes, to about 3 digits.
 30. (a) The splitting shrinks rapidly (roughly exponentially in $\sqrt{V_0}$). (b) The states localize, each in one well: a small tilt beats the tiny tunnel coupling.
-31. (a) $\langle x \rangle$ moves at 1.2; the width grows as stated. (b) Unchanged to 4 digits. (c) The packet doesn't move; kinetic energy is what makes it travel.
+31. (a) $\langle x \rangle$ moves at 1.2; the width grows as stated. (b) Halving `dt` from 0.05 to 0.025 shifts the transmitted fraction from 0.5436 to 0.5445 (a small time-step error from the sharp barrier edges); halving again to 0.0125 holds steady at 0.5445 to 4 digits. (c) The packet doesn't move; kinetic energy is what makes it travel.
 32. (a) Low energies drop most (thicker barriers punish small $E$). (b) Yes, sharp transmission peaks appear at resonances.
 33. (b) Counts split between 000 and 111 only. (c) $16 \times 2^{30}$ bytes = 16 GiB.
 34. (a) $S = 1 + 0 + 0 - 1 = 0$; these settings aren't the ones that reveal the quantum advantage. (b) 6 iterations give about 0.997; $\frac{\pi}{4}\sqrt{64} \approx 6.3$. (c) It drops noticeably; noise steadily erases the amplification.
