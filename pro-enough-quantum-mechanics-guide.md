@@ -2249,7 +2249,7 @@ Grouped by job. The section number tells you where the full story lives.
 ### C
 - **CHSH (Clauser-Horne-Shimony-Holt):** The form of Bell's inequality, $\lvert S \rvert \le 2$.
 - **CNOT (controlled-NOT):** Two-qubit gate that flips the target when the control is 1.
-- **Code distance:** How many errors a quantum error-correcting code can detect; bigger is better.
+- **Code distance ($d$):** The smallest number of physical errors that can cause an undetected logical error; a distance-$d$ code detects up to $d - 1$ errors and corrects up to $\lfloor(d - 1)/2\rfloor$ (bigger is better).
 - **Collapse:** The update of the state to the observed eigenvector after a measurement.
 - **Commutator:** $[A, B] = AB - BA$; zero means compatible observables.
 - **Complex conjugate:** $a - bi$ for $a + bi$; written $z^*$.
