@@ -1349,7 +1349,7 @@ $$
 
 That violates $|S| \le 2$, and $2\sqrt2$ is the most quantum mechanics allows (the **Tsirelson bound**).
 
-![Correlation versus angle difference: the quantum cosine curve bulges above the straight-line correlation of a simple local model at 45 and 135 degrees, the angles used in the CHSH test.](figures/fig_chsh.svg)
+![Correlation versus angle difference: the quantum cosine curve bulges above the straight-line correlation of a simple local model at ±45 degrees and dips below it at 135 degrees, the angles used in the CHSH test.](figures/fig_chsh.svg)
 
 *Figure 10. Quantum correlations (blue) versus a simple local hidden-variable model (red dashed). At the CHSH angles the cosine sits outside what any local model can reach in combination.*
 
