@@ -808,8 +808,8 @@ The exponential is everything. **Tunneling falls off exponentially with barrier 
 
 **An electron with $E = 1$ eV meets a barrier $V_0 = 5$ eV high and 0.50 nm wide. Find $T$.**
 
-1. $\kappa = \sqrt{2m(V_0 - E)}/\hbar = \sqrt{2(9.109 \times 10^{-31})(4 \times 1.602 \times 10^{-19})}/(1.055 \times 10^{-34}) = 1.02 \times 10^{10}\ \text{m}^{-1}$, or $10.2\ \text{nm}^{-1}$.
-2. $2\kappa d = 2 \times 10.2 \times 0.50 = 10.2$, and $e^{-10.2} \approx 3.5 \times 10^{-5}$.
+1. $\kappa = \sqrt{2m(V_0 - E)}/\hbar = \sqrt{2(9.109 \times 10^{-31})(4 \times 1.602 \times 10^{-19})}/(1.055 \times 10^{-34}) = 1.024 \times 10^{10}\ \text{m}^{-1}$, or $10.24\ \text{nm}^{-1}$.
+2. $2\kappa d = 2 \times 10.24 \times 0.50 = 10.24$, and $e^{-10.24} \approx 3.57 \times 10^{-5}$.
 3. Prefactor: $16 \times 0.2 \times 0.8 = 2.56$. So $T \approx 9.1 \times 10^{-5}$.
 
 About 1 in 11,000 electrons gets through. Widen the barrier to 0.60 nm and $T$ drops to about $1.2 \times 10^{-5}$, nearly 8 times less from one extra ångström.
