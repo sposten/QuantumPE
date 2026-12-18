@@ -84,8 +84,8 @@ def photoelectric():
     ax.set_ylabel("Max electron kinetic energy (eV)")
     ax.set_xlim(0, 1.6)
     ax.set_ylim(0, 4.5)
-    ax.text(0.95, 3.3, "slope = h (same for every metal)", color=INK)
-    ax.text(0.2, 0.3, "below threshold:\nno electrons at any brightness", color=INK)
+    ax.text(0.42, 2.55, "slope = h\n(same for every metal)", color=INK)
+    ax.text(0.05, 0.35, "below threshold:\nno electrons\nat any brightness", color=INK)
     ax.legend(loc="upper left")
     save(fig, "fig_photoelectric")
 
@@ -279,7 +279,7 @@ def double_well():
     a1.legend(fontsize=8.5, loc="upper center")
     a1.set_ylabel("Energy")
     left = (s0 * psi[0] - s1 * psi[1]) / np.sqrt(2)
-    a2.plot(x, E[0] + 1.5 * left, color=GREEN, lw=2, label="(ψ0 − ψ1)/√2: sits in the left well")
+    a2.plot(x, E[0] + 1.5 * left, color=GREEN, lw=2, label="(ψ0 − ψ1)/√2:\nsits in the left well")
     a2.legend(fontsize=8.5, loc="upper center")
     save(fig, "fig_double_well")
 
@@ -322,6 +322,8 @@ def chsh():
     ax.set_xlabel("Angle between Alice's and Bob's settings, Δ (degrees)")
     ax.set_ylabel("Correlation E")
     ax.set_xticks([-180, -135, -90, -45, 0, 45, 90, 135, 180])
+    ax.set_ylim(-1.1, 1.52)
+    ax.set_yticks([-1.0, -0.5, 0.0, 0.5, 1.0])
     ax.legend(loc="upper left", fontsize=9)
     save(fig, "fig_chsh")
 
