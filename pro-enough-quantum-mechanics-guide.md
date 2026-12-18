@@ -756,9 +756,9 @@ $V = 0$ for $|x| < a$ and $V = V_0$ outside. Look for bound states with $0 < E <
 
 The rule at each wall is that $\phi$ and $\phi'$ must both be continuous (no kinks where $V$ is finite). Matching an oscillating inside to a decaying outside only works for certain energies, which gives a transcendental equation like $k\tan(ka) = \kappa$ for the even states. It has no closed-form solution, so you solve it graphically or numerically. Section 29 skips the algebra entirely and lets a matrix eigensolver do it.
 
-![Finite well of depth 20 with its three bound states. Each wavefunction oscillates inside the well and decays exponentially into the shaded classically forbidden walls.](figures/fig_finite_well.svg)
+![Finite well of depth 20 with its lowest three bound states. Each wavefunction oscillates inside the well and decays exponentially into the shaded classically forbidden walls.](figures/fig_finite_well.svg)
 
-*Figure 6. A finite well (units $\hbar = m = 1$, half-width $a = 1$, depth $V_0 = 20$). The wavefunctions leak into the walls and decay there. Computed with the solver you'll build in Section 29.*
+*Figure 6. A finite well (units $\hbar = m = 1$, half-width $a = 1$, depth $V_0 = 20$). The lowest three bound states are shown; their wavefunctions leak into the walls and decay there. Computed with the solver you'll build in Section 29.*
 
 #### What Changes Compared With the Infinite Box
 
